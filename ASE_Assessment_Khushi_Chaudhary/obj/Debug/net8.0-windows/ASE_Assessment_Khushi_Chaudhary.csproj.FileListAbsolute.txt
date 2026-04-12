@@ -1,7 +1,0 @@
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.csproj.AssemblyReference.cache
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.Form1.resources
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.csproj.GenerateResource.cache
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.AssemblyInfoInputs.cache
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.AssemblyInfo.cs
-C:\Users\Dell\Desktop\ASE_Assessment_Khushi_Chaudhary\ASE_Assessment_Khushi_Chaudhary\obj\Debug\net8.0-windows\ASE_Assessment_Khushi_Chaudhary.csproj.CoreCompileInputs.cache
